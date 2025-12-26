@@ -35,6 +35,9 @@ public class LandingPage {
 	{
 		firstNameLogin.sendKeys(firstName);
 		lastNameLogin.sendKeys(lastName);
+		
+		firstNameLogin.sendKeys(firstName1);
+		lastNameLogin.sendKeys(lastName1);
 		//submit.click();
 	}
 	public void goTo()
